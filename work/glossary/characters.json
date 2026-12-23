@@ -1,0 +1,156 @@
+[
+ {
+  "jp": "北沢沙紀",
+  "en": "Saki Kitazawa",
+  "nickname": "Saki; \"Saki the Speed Demon\"",
+  "gender": "female",
+  "personality": "Bold, impulsive, quick with a joke; soft-hearted under the bluster. Resents her father.",
+  "position": "24, freelance celebrity-scoop photographer; protagonist",
+  "voice": "高乃麗",
+  "source": "https://ja.wikipedia.org/wiki/スキャンダル_(ゲーム)",
+  "note": ""
+ },
+ {
+  "jp": "リョウ",
+  "en": "Ryo",
+  "nickname": "",
+  "gender": "male",
+  "personality": "Cold, terse, blunt. Few words, no contractions of feeling.",
+  "position": "Mysterious Southeast Asian man inside the arms ring; seeks revenge on Haejima for his sister",
+  "voice": "江原正士",
+  "source": "https://ja.wikipedia.org/wiki/スキャンダル_(ゲーム)",
+  "note": ""
+ },
+ {
+  "jp": "加々美達矢",
+  "en": "Tatsuya Kagami",
+  "nickname": "Kagami",
+  "gender": "male",
+  "personality": "Earnest, a bit goofy, idealistic; calls Saki \"Saki\" (沙紀くん)",
+  "position": "Career police officer on leave, Metropolitan Police International Investigation Division",
+  "voice": "子安武人",
+  "source": "https://ja.wikipedia.org/wiki/スキャンダル_(ゲーム)",
+  "note": ""
+ },
+ {
+  "jp": "ハエジマ",
+  "en": "Haejima",
+  "nickname": "",
+  "gender": "male",
+  "personality": "Sadistic, theatrical, falsely polite; obsessed with corpses",
+  "position": "Executive and killer of the arms smuggling ring",
+  "voice": "麦人",
+  "source": "https://ja.wikipedia.org/wiki/スキャンダル_(ゲーム)",
+  "note": "No kanji or official romanization known"
+ },
+ {
+  "jp": "澤木漣",
+  "en": "Ren Sawaki",
+  "nickname": "Part-Timer (バイトくん)",
+  "gender": "male",
+  "personality": "Cheerful, slightly whiny junior; always calls Saki \"Senpai\"",
+  "position": "Photography student, part-timer and Saki's assistant",
+  "voice": "鈴村健一",
+  "source": "https://ja.wikipedia.org/wiki/スキャンダル_(ゲーム)",
+  "note": "The game and Wikipedia write 漣"
+ },
+ {
+  "jp": "望月のどか",
+  "en": "Nodoka Mochizuki",
+  "nickname": "Nodoka",
+  "gender": "female",
+  "personality": "Bubbly, teasing, casual; hides her envy",
+  "position": "24, aspiring stylist, Saki's roommate",
+  "voice": "内川藍維",
+  "source": "https://ja.wikipedia.org/wiki/スキャンダル_(ゲーム)",
+  "note": ""
+ },
+ {
+  "jp": "シャンマオ",
+  "en": "Shan Mao",
+  "nickname": "",
+  "gender": "female",
+  "personality": "Calm, very formal English without contractions; \"Ms. Kitazawa\"",
+  "position": "Lao Shu's attendant, later runs the shop",
+  "voice": "勝生真沙子",
+  "source": "https://ja.wikipedia.org/wiki/スキャンダル_(ゲーム)",
+  "note": ""
+ },
+ {
+  "jp": "ラオシュー",
+  "en": "Lao Shu",
+  "nickname": "Mr. Lao Shu",
+  "gender": "male",
+  "personality": "Genial old broker; slightly formal, non-native phrasing; \"Miss Saki\"",
+  "position": "Information broker in Yokohama Chinatown",
+  "voice": "石森達幸",
+  "source": "https://ja.wikipedia.org/wiki/スキャンダル_(ゲーム)",
+  "note": ""
+ },
+ {
+  "jp": "小野塚",
+  "en": "Onozuka",
+  "nickname": "Inspector Onozuka",
+  "gender": "male",
+  "personality": "Gruff, weary, bitter",
+  "position": "Police inspector, Nishi-Shinjuku Station",
+  "voice": "金尾哲夫",
+  "source": "https://ja.wikipedia.org/wiki/スキャンダル_(ゲーム)",
+  "note": ""
+ },
+ {
+  "jp": "北沢彰",
+  "en": "Akira Kitazawa",
+  "nickname": "Saki's Father",
+  "gender": "male",
+  "personality": "Quiet, distant, regretful",
+  "position": "Photojournalist, missing",
+  "voice": "大友龍三郎",
+  "source": "https://ja.wikipedia.org/wiki/スキャンダル_(ゲーム)",
+  "note": "Given name reading unverified"
+ },
+ {
+  "jp": "ジル・サウザー",
+  "en": "Jill Souther",
+  "nickname": "Jill",
+  "gender": "male",
+  "personality": "",
+  "position": "World-famous rock musician",
+  "voice": "",
+  "source": "https://ja.wikipedia.org/wiki/スキャンダル_(ゲーム)",
+  "note": "Spelling unverified; \"Souther\" follows the katakana"
+ },
+ {
+  "jp": "和泉沙耶香",
+  "en": "Sayaka Izumi",
+  "nickname": "",
+  "gender": "female",
+  "personality": "",
+  "position": "Top idol",
+  "voice": "堀江由衣",
+  "source": "https://ja.wikipedia.org/wiki/スキャンダル_(ゲーム)",
+  "note": "Reading unverified"
+ },
+ {
+  "jp": "黒樹玲子",
+  "en": "Reiko Kuroki",
+  "nickname": "",
+  "gender": "male (lives and works as a woman)",
+  "personality": "Poised, wry",
+  "position": "Actress",
+  "voice": "柏倉つとむ",
+  "source": "https://ja.wikipedia.org/wiki/スキャンダル_(ゲーム)",
+  "note": "Reading unverified"
+ },
+ {
+  "jp": "氷室高士",
+  "en": "Takashi Himuro",
+  "nickname": "",
+  "gender": "male",
+  "personality": "",
+  "position": "Actor, Sayaka's father",
+  "voice": "",
+  "source": "game script",
+  "note": "Given name reading unverified"
+ }
+]

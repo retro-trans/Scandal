@@ -1,0 +1,791 @@
+{
+"4111a0": [
+"="
+],
+"4111b8": [
+"="
+],
+"4111d0": [
+"="
+],
+"4111e0": [
+"="
+],
+"4111f8": [
+"="
+],
+"411210": [
+"Quit the game?"
+],
+"411228": [
+"Quit the replay?"
+],
+"411248": [
+"="
+],
+"411528": [
+"There is no memory card (PS2)"
+],
+"411550": [
+"in MEMORY CARD slot 1, so SCANDAL"
+],
+"411578": [
+"data cannot be saved."
+],
+"4115a8": [
+"To save, you need a"
+],
+"4115c0": [
+"memory card (PS2) with at least 102KB"
+],
+"4115f0": [
+"of free space: 51KB for system data"
+],
+"411610": [
+"and 51KB for game data."
+],
+"411638": [
+"The memory card (PS2) in MEMORY CARD"
+],
+"411668": [
+"slot 1 may not have enough free space"
+],
+"411698": [
+"to save SCANDAL data."
+],
+"4116d0": [
+"To save, you need a card with at least"
+],
+"411708": [
+"102KB of free space: 51KB for system"
+],
+"411740": [
+"data and 51KB for game data."
+],
+"411760": [
+"The memory card (PS2) has game data"
+],
+"411788": [
+"on it, but no system data."
+],
+"4117b0": [
+"If you load this game data and start"
+],
+"4117e0": [
+"playing, your completion rate and other"
+],
+"411810": [
+"records will be taken from"
+],
+"411830": [
+"the game data."
+],
+"411870": [
+"Checking memory card (PS2)..."
+],
+"411890": [
+"Do not remove the memory card (PS2)."
+],
+"4118c0": [
+"Game Data %02d"
+],
+"4118d8": [
+"To start the game as is,"
+],
+"4118f8": [
+"press the START button."
+],
+"412100": [
+"New Game"
+],
+"412110": [
+"Load Data"
+],
+"412120": [
+"Settings"
+],
+"412130": [
+"Replay"
+],
+"412140": [
+"Presents"
+],
+"412150": [
+"Display Settings"
+],
+"412160": [
+"Vibration Settings"
+],
+"412170": [
+"Window Position"
+],
+"412188": [
+"Wallpaper & Frame"
+],
+"4121a0": [
+"Text Display"
+],
+"4121b8": [
+"Completion Rate"
+],
+"4121c8": [
+"Screen Effects"
+],
+"4121e0": [
+"Restore Defaults"
+],
+"4121f0": [
+"Sound Type"
+],
+"412208": [
+"DUALSHOCK Vibration"
+],
+"412220": [
+"Widescreen"
+],
+"412230": [
+"Custom"
+],
+"412240": [
+"Wallpaper & Frame"
+],
+"412258": [
+"Text Frame Only"
+],
+"412268": [
+"Wallpaper Only"
+],
+"412598": [
+"Text Window Position"
+],
+"4125b0": [
+"Move Window"
+],
+"4125c8": [
+"Resize Window"
+],
+"4125e0": [
+"Hold and use the D-pad:"
+],
+"4125f8": [
+"  Change window frame size"
+],
+"412618": [
+"Switch between animation and text frame"
+],
+"412640": [
+"Cancel (Back to Display Settings)"
+],
+"412668": [
+"Restore Defaults"
+],
+"412678": [
+"Show Controls"
+],
+"412688": [
+"Choice Window Position"
+],
+"412840": [
+"Ending Theme"
+],
+"412878": [
+"Lyrics: Tama"
+],
+"412888": [
+"Music: Takuya"
+],
+"412898": [
+"Arrangement: Masahide Sakuma & Hysteric Blue"
+],
+"4128f0": [
+"Episode 34 Theme"
+],
+"412908": [
+"Ai Tokunaga"
+],
+"412918": [
+"Lyrics: Yuka Matsumoto"
+],
+"412928": [
+"Music: Masaki Tanimoto"
+],
+"412938": [
+"Arrangement: Kunio Kubota"
+],
+"412950": [
+"(Artemis Promotion)"
+],
+"412970": [
+"Lyrics: Hajime Iwasaki"
+],
+"412988": [
+"Music: Hajime Iwasaki"
+],
+"4129a0": [
+"{pad42}Toshio Kihara"
+],
+"4129b0": [
+"Arrangement: Toshio Kihara"
+],
+"412c78": [
+"Ending List"
+],
+"412c90": [
+"Music: Theme Song"
+],
+"412ca0": [
+"Music: Sayaka Izumi"
+],
+"412cb8": [
+"Music: Jill Souther"
+],
+"412cd0": [
+"Music: BGM Collection"
+],
+"412ce0": [
+"Art: Saki Kitazawa 1"
+],
+"412cf8": [
+"Art: Saki Kitazawa 2"
+],
+"412d10": [
+"Art: Saki Kitazawa 3"
+],
+"412d28": [
+"Art: Saki Kitazawa 4"
+],
+"412d40": [
+"Art: Saki Kitazawa 5"
+],
+"412d58": [
+"Art: Ryo 1"
+],
+"412d70": [
+"Art: Ryo 2"
+],
+"412d88": [
+"Art: Tatsuya Kagami 1"
+],
+"412da0": [
+"Art: Tatsuya Kagami 2"
+],
+"412db8": [
+"Art: Tatsuya Kagami 3"
+],
+"412dd0": [
+"Art: Nodoka Mochizuki"
+],
+"412de8": [
+"Art: Ren Sawaki"
+],
+"412e00": [
+"Art: Haejima"
+],
+"412e18": [
+"Art: Lao Shu"
+],
+"412e30": [
+"Art: Shan Mao"
+],
+"412e48": [
+"Art: Jill Souther"
+],
+"412e68": [
+"Art: Jill's Lover"
+],
+"412e80": [
+"Art: Saki's Father"
+],
+"412e98": [
+"Art: Saki's Mother"
+],
+"412eb0": [
+"Art: Inspector Onozuka"
+],
+"412ec8": [
+"Art: Reiko Kuroki"
+],
+"412ee0": [
+"Art: Sayaka Izumi"
+],
+"412ef8": [
+"Art: Takashi Himuro"
+],
+"412f10": [
+"Art: Guard"
+],
+"412f28": [
+"Art: Organization Men"
+],
+"412f40": [
+"Art: Police Officer"
+],
+"412f50": [
+"Art: Others 1"
+],
+"412f68": [
+"Art: Others 2"
+],
+"412f80": [
+"Art: Backgrounds"
+],
+"413028": [
+"button: OK"
+],
+"413038": [
+"button: Cancel"
+],
+"413050": [
+"D-pad: Move cursor"
+],
+"413110": [
+": Play{pad144}: Cancel{pad360}: Stop"
+],
+"413140": [
+"BGM List{pad96}D-pad: Select"
+],
+"413158": [
+"Lovers"
+],
+"413168": [
+"Beginning"
+],
+"413180": [
+"="
+],
+"413320": [
+"="
+],
+"413380": [
+"Endings cleared:  %2d/35"
+],
+"4133a0": [
+"Completion rate:  %3.2f%%"
+],
+"4133c0": [
+"Play time:  %4d:%02d:%02d"
+],
+"4133e0": [
+"Times played:  %4d"
+],
+"413400": [
+"Director's Cut"
+],
+"413418": [
+"Episode 00"
+],
+"413430": [
+"?????????"
+],
+"413790": [
+"Replay this episode?"
+],
+"4137b8": [
+"="
+],
+"416348": [
+"Save to this file?"
+],
+"416368": [
+"="
+],
+"416378": [
+"Overwrite this file?"
+],
+"416398": [
+"Load this file?"
+],
+"4163b8": [
+"There is no system data. Continuing may"
+],
+"4163e8": [
+"affect your completion rate and settings."
+],
+"416418": [
+"Load it?{pad216}Ｙｅｓ　Ｎｏ"
+],
+"416438": [
+"Please select a file."
+],
+"416458": [
+"Saving..."
+],
+"416468": [
+"Loading..."
+],
+"416478": [
+"The memory card (PS2) is"
+],
+"4164a0": [
+"not formatted. Format it now?"
+],
+"4164c8": [
+"Save complete."
+],
+"4164e0": [
+"Load complete."
+],
+"4164f8": [
+"Formatting..."
+],
+"416510": [
+"Format failed."
+],
+"416530": [
+"Load failed."
+],
+"416548": [
+"Save failed."
+],
+"416560": [
+"Not enough free space on the memory card (PS2)"
+],
+"416590": [
+"in slot 1. Saving new game data requires at least"
+],
+"4165c0": [
+"51KB of free space. Press any button."
+],
+"4165f0": [
+"Not enough free space on the memory card (PS2)"
+],
+"416620": [
+"in slot 1. Saving data requires at least"
+],
+"416650": [
+"102KB of free space. Press any button."
+],
+"416680": [
+"The memory card (PS2) in slot 1 is 102KB short"
+],
+"4166b0": [
+"of the total free space needed to save new"
+],
+"4166e0": [
+"game data and system data. Press any button."
+],
+"416710": [
+"Exit the save screen?"
+],
+"415440": [
+"="
+],
+"415458": [
+"="
+],
+"415470": [
+"="
+],
+"415488": [
+"{pad49}Episode %02d"
+],
+"4154a0": [
+"="
+],
+"4154d0": [
+"Completion rate: %3.2f%%"
+],
+"4154e0": [
+"{pad14}Save your game?"
+],
+"4154f8": [
+"* If you do not save, the results of this play"
+],
+"415528": [
+"will not be recorded in the system data."
+],
+"415758": [
+"You can now replay the Director's Cut"
+],
+"415778": [
+"of every episode from the Ending List"
+],
+"4157a0": [
+"in the Presents menu."
+],
+"4157c8": [
+" "
+],
+"4157e0": [
+"Thank you very much"
+],
+"415808": [
+"for playing through this game."
+],
+"415828": [
+"With heartfelt gratitude from all the staff."
+],
+"415850": [
+"This story is a work of fiction."
+],
+"415878": [
+"Any resemblance to real persons, places"
+],
+"4158a0": [
+"or organizations is purely coincidental."
+],
+"415ad0": [
+"="
+],
+"415ae8": [
+"="
+],
+"415af8": [
+"Loading."
+],
+"415b08": [
+"Do not remove the memory card (PS2)..."
+],
+"415b38": [
+"Load failed."
+],
+"415b50": [
+"Press any button."
+],
+"415b70": [
+"The last saved game data could not be found."
+],
+"415ba0": [
+"There is no memory card (PS2) in slot 1."
+],
+"415bd0": [
+"Start the game anyway?"
+],
+"415bf0": [
+"Checking memory card (PS2)..."
+],
+"415c18": [
+"Do not remove the memory card (PS2)."
+],
+"415e70": [
+"There is no game data."
+],
+"415f20": [
+"="
+],
+"415f80": [
+"="
+],
+"415fc0": [
+"button: OK"
+],
+"415fd0": [
+"button: Cancel"
+],
+"415fe8": [
+"Up/Down: Select file"
+],
+"416008": [
+"Checking memory card (PS2)..."
+],
+"416028": [
+"Do not remove the memory card (PS2)."
+],
+"416068": [
+"="
+],
+"416078": [
+"There is no memory card (PS2) inserted."
+],
+"4160a0": [
+"Please insert a memory card (PS2)"
+],
+"4160c8": [
+"into slot 1."
+],
+"4160d8": [
+"There is no game data."
+],
+"4160f8": [
+"Not enough free space on the memory card (PS2) in"
+],
+"416128": [
+"slot 1. Saving data requires"
+],
+"416158": [
+"at least 51KB of free space."
+],
+"416170": [
+"slot 1. Saving data requires at least 102KB"
+],
+"4161a0": [
+"Could not access"
+],
+"4161b8": [
+"the memory card (PS2)."
+],
+"4161d8": [
+"Press any button."
+],
+"4137d8": [
+"="
+],
+"413448": [
+"Episode 01"
+],
+"413460": [
+"Episode 02"
+],
+"413478": [
+"Episode 03"
+],
+"413490": [
+"Episode 04"
+],
+"4134a8": [
+"Episode 05"
+],
+"4134c0": [
+"Episode 06"
+],
+"4134d8": [
+"Episode 07"
+],
+"4134f0": [
+"Episode 08"
+],
+"413508": [
+"Episode 09"
+],
+"413520": [
+"Episode 10"
+],
+"413538": [
+"Episode 11"
+],
+"413550": [
+"Episode 12"
+],
+"413568": [
+"Episode 13"
+],
+"413580": [
+"Episode 14"
+],
+"413598": [
+"Episode 15"
+],
+"4135b0": [
+"Episode 16"
+],
+"4135c8": [
+"Episode 17"
+],
+"4135e0": [
+"Episode 18"
+],
+"4135f8": [
+"Episode 19"
+],
+"413610": [
+"Episode 20"
+],
+"413628": [
+"Episode 21"
+],
+"413640": [
+"Episode 22"
+],
+"413658": [
+"Episode 23"
+],
+"413670": [
+"Episode 24"
+],
+"413688": [
+"Episode 25"
+],
+"4136a0": [
+"Episode 26"
+],
+"4136b8": [
+"Episode 27"
+],
+"4136d0": [
+"Episode 28"
+],
+"4136e8": [
+"Episode 29"
+],
+"413700": [
+"Episode 30"
+],
+"413718": [
+"Episode 31"
+],
+"413730": [
+"Episode 32"
+],
+"413748": [
+"Episode 33"
+],
+"413760": [
+"Episode 34"
+],
+"413778": [
+"Episode 35"
+],
+"419510": [
+"Warning"
+],
+"419580": [
+"Back"
+],
+"419588": [
+"Standard"
+],
+"419590": [
+"Hide"
+],
+"419598": [
+"OK"
+],
+"4195b0": [
+"Flashpoint"
+],
+"4195b8": [
+"Shudder"
+],
+"4195c0": [
+"Crisis"
+],
+"4195c8": [
+"Shock"
+],
+"4195d0": [
+"Anguish"
+],
+"4195d8": [
+"Time to Strike"
+],
+"4195e0": [
+"Exile"
+],
+"4195e8": [
+"Rebellion"
+],
+"4195f0": [
+"Resolve"
+],
+"4195f8": [
+"Bone and Sinew"
+],
+"419600": [
+"Madness"
+],
+"419608": [
+"Reprisal"
+],
+"419610": [
+"Panic"
+],
+"419618": [
+"Critical Point"
+],
+"419620": [
+"Way Out"
+],
+"419628": [
+"Activation"
+]
+}

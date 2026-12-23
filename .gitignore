@@ -1,0 +1,33 @@
+# game data and Japanese text: never commit
+*.iso
+*.zip
+*.bin
+*.p2s
+work/source/
+work/emulator/
+work/output/
+work/translation/*/files/
+incoming/
+*.xdelta
+*.dll
+*.CPG
+.venv/
+AGENTS.md
+BASE_RULES.md
+debug_tools_guide.md
+work/ui/*.png
+work/ui/labelled/
+work/ui/shots/*.png
+!work/ui/lao_shu_sampling_0.1.7.png
+!work/ui/shots/ending_disclaimer_0.1.8.png
+!work/ui/shots/ending_thanks_0.1.8.png
+!work/ui/shots/wide_sub_0.1.9.png
+# translation working files (commit the *.en.json copies written by tools/strip_jp.py)
+work/translation/*/*.txt
+work/ui/shots/t*.png
+__pycache__/
+*.pyc
+tools/native/*.o
+.p.py
+*.PSS
+*.PCG

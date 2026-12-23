@@ -1,0 +1,228 @@
+{
+ "places": [
+  {
+   "jp": "ヨコハマ",
+   "en": "Yokohama",
+   "note": "",
+   "source": "game script"
+  },
+  {
+   "jp": "中華街",
+   "en": "Chinatown",
+   "note": "Yokohama Chinatown",
+   "source": "game script"
+  },
+  {
+   "jp": "第２４地区",
+   "en": "District 24",
+   "note": "lawless slum",
+   "source": "game script"
+  },
+  {
+   "jp": "第２埠頭",
+   "en": "Pier 2",
+   "note": "",
+   "source": "game script"
+  },
+  {
+   "jp": "第３埠頭",
+   "en": "Pier 3",
+   "note": "",
+   "source": "game script"
+  },
+  {
+   "jp": "ヨコハマ港",
+   "en": "Yokohama Harbor",
+   "note": "",
+   "source": "game script"
+  },
+  {
+   "jp": "首都高速",
+   "en": "Metropolitan Expressway",
+   "note": "",
+   "source": "game script"
+  },
+  {
+   "jp": "編集部",
+   "en": "editorial office",
+   "note": "",
+   "source": "game script"
+  },
+  {
+   "jp": "大使館",
+   "en": "embassy",
+   "note": "",
+   "source": "game script"
+  }
+ ],
+ "organizations": [
+  {
+   "jp": "警視庁",
+   "en": "Metropolitan Police",
+   "note": "",
+   "source": "game script"
+  },
+  {
+   "jp": "国際捜査課",
+   "en": "International Investigation Division",
+   "note": "",
+   "source": "game script"
+  },
+  {
+   "jp": "西新宿署",
+   "en": "Nishi-Shinjuku Station",
+   "note": "",
+   "source": "game script"
+  },
+  {
+   "jp": "武器密輸組織",
+   "en": "arms smuggling ring",
+   "note": "組織 alone = \"the organization\"",
+   "source": "game script"
+  },
+  {
+   "jp": "シウダダニア",
+   "en": "Ciudadania",
+   "note": "anti-government group; Spanish \"ciudadanía\", accent dropped (font has ASCII only)",
+   "source": "game script"
+  }
+ ],
+ "forms_of_address": [
+  {
+   "jp": "センパイ",
+   "en": "Senpai",
+   "note": "Ren to Saki, kept",
+   "source": "game script"
+  },
+  {
+   "jp": "編集長",
+   "en": "Chief",
+   "note": "name plate: Editor-in-Chief",
+   "source": "game script"
+  },
+  {
+   "jp": "バイトくん",
+   "en": "Part-Timer",
+   "note": "Saki's nickname for Ren",
+   "source": "game script"
+  },
+  {
+   "jp": "沙紀ちゃん",
+   "en": "Saki",
+   "note": "no honorific",
+   "source": "game script"
+  },
+  {
+   "jp": "沙紀くん",
+   "en": "Saki",
+   "note": "",
+   "source": "game script"
+  },
+  {
+   "jp": "沙紀さん",
+   "en": "Miss Saki",
+   "note": "Lao Shu; plain \"Saki\" from others",
+   "source": "game script"
+  },
+  {
+   "jp": "北沢様",
+   "en": "Ms. Kitazawa",
+   "note": "",
+   "source": "game script"
+  },
+  {
+   "jp": "署長",
+   "en": "Chief",
+   "note": "police",
+   "source": "game script"
+  }
+ ],
+ "terms": [
+  {
+   "jp": "芸能スクープ",
+   "en": "celebrity scoop",
+   "note": "",
+   "source": "game script"
+  },
+  {
+   "jp": "走り屋",
+   "en": "speed demon",
+   "note": "",
+   "source": "game script"
+  },
+  {
+   "jp": "死の商人",
+   "en": "merchants of death",
+   "note": "",
+   "source": "game script"
+  },
+  {
+   "jp": "仙人",
+   "en": "immortal sage",
+   "note": "",
+   "source": "game script"
+  },
+  {
+   "jp": "反魂の術",
+   "en": "art of returning the dead to life",
+   "note": "",
+   "source": "game script"
+  },
+  {
+   "jp": "指名手配",
+   "en": "wanted",
+   "note": "",
+   "source": "game script"
+  },
+  {
+   "jp": "やるドラ",
+   "en": "Yarudora",
+   "note": "series name, logo left as is",
+   "source": "game script"
+  }
+ ],
+ "menu": [
+  {
+   "jp": "選択",
+   "en": "Choice:",
+   "note": "label in the message log",
+   "source": "game script"
+  },
+  {
+   "jp": "おまけ",
+   "en": "Presents",
+   "note": "",
+   "source": "game script"
+  },
+  {
+   "jp": "エンディングリスト",
+   "en": "Ending List",
+   "note": "",
+   "source": "game script"
+  },
+  {
+   "jp": "コンプリート率",
+   "en": "Completion rate",
+   "note": "",
+   "source": "game script"
+  },
+  {
+   "jp": "壁紙",
+   "en": "wallpaper",
+   "note": "",
+   "source": "game script"
+  },
+  {
+   "jp": "字幕枠",
+   "en": "text frame",
+   "note": "",
+   "source": "game script"
+  }
+ ],
+ "style": [
+  "「」 -> curly double quotes, 『』 (thoughts) -> parentheses; the build adds them",
+  "... and -- are written as one glyph by the build",
+  "Haejima laughs \"Hee hee hee\" / \"Heh heh heh\"; Kagami's motto: \"Love conquers all.\"",
+  "US spelling; no Japanese name suffixes except Senpai"
+ ]
+}
