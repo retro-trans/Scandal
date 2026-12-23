@@ -8,7 +8,7 @@ We welcome proofreading, route testing and reports from real PS2 hardware. Join 
 
 ## Play it
 
-The first public patch, **v0.8.0**, is being prepared for the [releases page](https://github.com/retro-trans/Scandal/releases). It covers the story, endings, message log, options, controls, extras and credits.
+[Download Scandal English v0.8.0](https://github.com/retro-trans/Scandal/releases/tag/v0.8.0), the first public patch. It covers the story, endings, message log, options, controls, extras and credits.
 
 For subtitles below the picture, turn **Text** on and go to **Option → Window → WIDE SUB**, one step right of WIDE. WIDE SUB keeps the picture at its WIDE size and moves it up to fit the speaker and two lines of dialogue in the lower black bar. WIDE keeps subtitles over the picture.
 
@@ -24,7 +24,7 @@ Use an unmodified ISO from your own disc. Keep the original and back up your mem
 
 | Platform | Edition | Required input | Full patch |
 | --- | --- | --- | --- |
-| PS2 | Japan · SCPS-15001 | Original DVD ISO, 4,310,269,952 bytes | `Scandal-en-0.8.0.xdelta` |
+| PS2 | Japan · SCPS-15001 | Original DVD ISO, 4,310,269,952 bytes | [`Scandal-en-0.8.0.xdelta`](https://github.com/retro-trans/Scandal/releases/download/v0.8.0/Scandal-en-0.8.0.xdelta) |
 
 For manual installation, put the patch next to the ISO and run xdelta3.
 
@@ -37,7 +37,7 @@ xdelta3 -d -s "Scandal (Japan).iso" Scandal-en-0.8.0.xdelta Scandal-en-0.8.0.iso
 | Original | `fd7f88ce39d64afb8b947a6636eb2a36afdc11fb0c058d8653bc1387f45cd695` |
 | English v0.8.0 | `a9bfef25348de86f7efde4abb2c6bd2fc3e4013adbf9d36425f03061c989cdef` |
 
-Compare the patch with `SHA256SUMS.txt` on the release. The output should be 4,314,136,576 bytes.
+Compare the patch with [SHA256SUMS.txt](https://github.com/retro-trans/Scandal/releases/download/v0.8.0/SHA256SUMS.txt). The [build manifest](https://github.com/retro-trans/Scandal/releases/download/v0.8.0/BUILD-MANIFEST.json) lists the source revision and all three file hashes. The output should be 4,314,136,576 bytes.
 
 ## Check the translation
 
@@ -78,4 +78,4 @@ This fan patch is free for noncommercial use. Do not sell it, charge for access 
 
 All 13 story scripts, the ending, choices and menus have English text. There are 66 captions across 49 movies, plus two captioned stills. The logo, save icon title and some small background text remain in Japanese.
 
-PCSX2 testing covered dialogue, choices, display modes, saves and ending screens. Full route coverage and physical PS2 testing are pending. If a TV cuts off the last line in WIDE SUB, try WIDE. See the [changelog](CHANGELOG.md) for display fixes and known limitations.
+A clean rebuild, manual xdelta3 and Retro Trans Automatic 0.5.29 produced identical English ISOs. PCSX2 testing covered dialogue, choices, display modes, saves and ending screens. Full route coverage and physical PS2 testing are pending. If a TV cuts off the last line in WIDE SUB, try WIDE. See the [changelog](CHANGELOG.md) for display fixes and known limitations.
