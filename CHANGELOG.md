@@ -1,5 +1,8 @@
 # Changelog
 
+## Documentation - 2026-12-24
+- Added the recommended 16:9 aspect ratio and explained FULL and WIDE SUB in the README and v0.8.0 release notes.
+
 ## 0.8.0 - 2026-12-23
 First public English patch for the Japanese PS2 release (SCPS-15001).
 

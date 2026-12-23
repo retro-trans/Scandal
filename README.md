@@ -10,7 +10,14 @@ We welcome proofreading, route testing and reports from real PS2 hardware. Join 
 
 [Download Scandal English v0.8.0](https://github.com/retro-trans/Scandal/releases/tag/v0.8.0), the first public patch. It covers the story, endings, message log, options, controls, extras and credits.
 
-For subtitles below the picture, turn **Text** on and go to **Option → Window → WIDE SUB**, one step right of WIDE. WIDE SUB keeps the picture at its WIDE size and moves it up to fit the speaker and two lines of dialogue in the lower black bar. WIDE keeps subtitles over the picture.
+### Recommended display settings
+
+We recommend playing *Scandal* with your TV or PCSX2 set to a **16:9 aspect ratio**. In the game, set **Option → Text** to **ON**. The patch adds two modes under **Option → Window**.
+
+- **FULL** fills the 16:9 screen with subtitles and choices over the picture. It crops a little from each side. Menus and the message log appear wider.
+- **WIDE SUB** keeps the WIDE picture size and shifts it up so the speaker’s name and two lines of dialogue fit in the lower black bar. Select it one step to the right of WIDE.
+
+The original **WIDE** mode remains the default and shows subtitles over the picture.
 
 ![Lao Shu speaking to Saki with subtitles in the lower black bar](work/ui/shots/wide_sub_0.1.9.png)
 
